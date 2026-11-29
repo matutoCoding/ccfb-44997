@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#222;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:6px}
+figure{margin:0;background:#000}
+canvas{width:100%;height:220px;display:block}
+figcaption{color:#bbb;font:11px monospace;padding:2px 4px}
+</style></head><body><div id="out"></div>
+<script type="module">
+import { WoodRenderer } from '/src/gl/renderer.ts';
+import { toRenderParams } from '/src/core/optics.ts';
+import { SPECIES, DYE_BY_ID, PROCESS_TEMPLATES } from '/src/core/library.ts';
+
+const cases = [];
+for (const fid of ['rift','flat','rotary']) {
+  for (const sid of ['oak-white','walnut-black','maple-hard','pine']) {
+    cases.push({species:SPECIES.find(s=>s.id===sid), figure:fid, steps:PROCESS_TEMPLATES[0].steps});
+  }
+}
+cases.push({species:SPECIES.find(s=>s.id==='oak-white'), figure:'flat', steps:PROCESS_TEMPLATES[2].steps});
+cases.push({species:SPECIES.find(s=>s.id==='maple-hard'), figure:'rift', steps:PROCESS_TEMPLATES[1].steps});
+cases.push({species:SPECIES.find(s=>s.id==='ash'), figure:'flat', steps:PROCESS_TEMPLATES[3].steps});
+cases.push({species:SPECIES.find(s=>s.id==='cherry'), figure:'flat', steps:PROCESS_TEMPLATES[4].steps});
+
+const out = document.getElementById('out');
+const errors = [];
+for (const [i,c] of cases.entries()) {
+  const fig = document.createElement('figure');
+  const cv = document.createElement('canvas');
+  const cap = document.createElement('figcaption');
+  cap.textContent = `${c.species.name} ${c.figure}`;
+  fig.append(cv, cap); out.append(fig);
+  try {
+    const r = new WoodRenderer(cv);
+    cv.style.width='100%'; cv.style.height='220px';
+    const p = toRenderParams(c.species, c.figure, c.steps, DYE_BY_ID, 1.5+i*0.3);
+    r.renderBoard(p, {light:1, zoom:1, origin:[0,0], boardW:600, boardH:400});
+  } catch(e) { errors.push(String(e)); cap.textContent += ' ERR '+String(e).slice(0,300); }
+}
+window.__errors = errors;
+window.__done = true;
+</script></body></html>

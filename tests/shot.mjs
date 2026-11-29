@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+const url = process.argv[2] || 'http://localhost:5173/tests/gl-harness.html';
+const out = process.argv[3] || 'tests/out/board.png';
+const W = +(process.argv[4]||1500), H = +(process.argv[5]||1300);
+const b = await chromium.launch({ args: ['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] });
+const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+const logs = [];
+p.on('console', m => logs.push(m.type()+': '+m.text()));
+p.on('pageerror', e => logs.push('PAGEERROR: '+e.message));
+await p.goto(url, { waitUntil: 'networkidle' });
+await p.waitForFunction(() => window.__done === true, { timeout: 60000 }).catch(()=>{});
+const errs = await p.evaluate(() => window.__errors || []);
+await p.screenshot({ path: out, fullPage: true });
+await b.close();
+console.log('errors:', JSON.stringify(errs, null, 1));
+console.log(logs.slice(0,30).join('\n'));

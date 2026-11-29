@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#111;color:#ccc;font:12px/1.4 monospace}
+.row{display:flex;gap:8px;padding:8px}
+figure{margin:0;flex:1}
+canvas{width:100%;height:260px;display:block;background:#000}
+figcaption{padding:3px 2px}
+</style></head><body>
+<div class="row" id="r1"></div><div class="row" id="r2"></div>
+<script type="module">
+import { WoodRenderer } from '/src/gl/renderer.ts';
+import { toRenderParams } from '/src/core/optics.ts';
+import { SPECIES, DYE_BY_ID, PROCESS_TEMPLATES } from '/src/core/library.ts';
+const mk = (row, list) => {
+  for (const c of list) {
+    const fig = document.createElement('figure');
+    const cv = document.createElement('canvas');
+    const cap = document.createElement('figcaption');
+    cap.textContent = c.label;
+    fig.append(cv, cap); document.getElementById(row).append(fig);
+    const r = new WoodRenderer(cv);
+    const sp = SPECIES.find(s=>s.id===c.sp);
+    const p = toRenderParams(sp, c.fig, c.steps || PROCESS_TEMPLATES[0].steps, DYE_BY_ID, c.seed??1.5);
+    r.renderBoard(p, {light:1, zoom:1, origin:[0,0], boardW:c.w??600, boardH:c.h??400});
+  }
+};
+mk('r1', [
+  {label:'白橡 径切', sp:'oak-white', fig:'rift'},
+  {label:'白橡 弦切', sp:'oak-white', fig:'flat'},
+  {label:'白橡 旋切', sp:'oak-white', fig:'rotary'},
+]);
+mk('r2', [
+  {label:'黑胡桃 弦切 胡桃色', sp:'walnut-black', fig:'flat', steps:PROCESS_TEMPLATES[2].steps},
+  {label:'松木 弦切 蜜色', sp:'pine', fig:'flat', steps:PROCESS_TEMPLATES[1].steps},
+  {label:'枫木 径切 本色', sp:'maple-hard', fig:'rift'},
+]);
+window.__done = true;
+</script></body></html>

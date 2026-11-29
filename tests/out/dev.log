@@ -1,0 +1,249 @@
+
+> woodtone-studio@1.0.0 dev
+> vite --port 5173
+
+
+  [32m[1mVITE[22m v5.4.11[39m  [2mready in [0m[1m426[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m00:42:09[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:42:20[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:42:20[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/renderer.ts[22m
+[2m00:43:42[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:43:43[22m [31m[1m[vite][22m[39m Pre-transform error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:300:13: ERROR: Multiple exports with the same name "BOARD_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:300:13: ERROR: The symbol "BOARD_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:318:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:318:13: ERROR: The symbol "WOOD_FRAG" has already been declared
+[2m00:43:43[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:300:13: ERROR: Multiple exports with the same name "BOARD_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:300:13: ERROR: The symbol "BOARD_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:318:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:318:13: ERROR: The symbol "WOOD_FRAG" has already been declared[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts[39m:300:13
+[33m  
+  [33mMultiple exports with the same name "BOARD_VERT"[33m
+  298|  `;
+  299|  
+  300|  export const BOARD_VERT = /* glsl */ `#version 300 es
+     |               ^
+  301|  precision highp float;
+  302|  layout(location = 0) in vec2 aPos;
+  
+  [33mThe symbol "BOARD_VERT" has already been declared[33m
+  298|  `;
+  299|  
+  300|  export const BOARD_VERT = /* glsl */ `#version 300 es
+     |               ^
+  301|  precision highp float;
+  302|  layout(location = 0) in vec2 aPos;
+  
+  [33mMultiple exports with the same name "WOOD_FRAG"[33m
+  316|  `;
+  317|  
+  318|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  319|  precision highp float;
+  320|  precision highp int;
+  
+  [33mThe symbol "WOOD_FRAG" has already been declared[33m
+  316|  `;
+  317|  
+  318|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  319|  precision highp float;
+  320|  precision highp int;
+  [39m
+      at failureErrorWithLog (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:1472:15)
+      at D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:755:50
+      at responseCallbacks.<computed> (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:622:9)
+      at handleIncomingPacket (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:677:12)
+      at Socket.readFromStdout (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:600:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+[2m00:44:41[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:45:12[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:46:56[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:48:30[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtests/look.html[22m
+[2m00:48:30[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtests/look.html[22m
+[2m00:49:19[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:50:09[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:50:09[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/core/library.ts[22m
+[2m00:52:43[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:52:43[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/renderer.ts[22m
+[2m00:53:55[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:55:02[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:56:04[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:56:55[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:56:56[22m [31m[1m[vite][22m[39m Pre-transform error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: Multiple exports with the same name "BOARD_OR_BOX_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: The symbol "BOARD_OR_BOX_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: The symbol "WOOD_FRAG" has already been declared
+[2m00:56:56[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: Multiple exports with the same name "BOARD_OR_BOX_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: The symbol "BOARD_OR_BOX_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: The symbol "WOOD_FRAG" has already been declared[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts[39m:326:13
+[33m  
+  [33mMultiple exports with the same name "BOARD_OR_BOX_VERT"[33m
+  324|  `;
+  325|  
+  326|  export const BOARD_OR_BOX_VERT = /* glsl */ `#version 300 es
+     |               ^
+  327|  precision highp float;
+  328|  
+  
+  [33mThe symbol "BOARD_OR_BOX_VERT" has already been declared[33m
+  324|  `;
+  325|  
+  326|  export const BOARD_OR_BOX_VERT = /* glsl */ `#version 300 es
+     |               ^
+  327|  precision highp float;
+  328|  
+  
+  [33mMultiple exports with the same name "WOOD_FRAG"[33m
+  353|  `;
+  354|  
+  355|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  356|  precision highp float;
+  357|  precision highp int;
+  
+  [33mThe symbol "WOOD_FRAG" has already been declared[33m
+  353|  `;
+  354|  
+  355|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  356|  precision highp float;
+  357|  precision highp int;
+  [39m
+      at failureErrorWithLog (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:1472:15)
+      at D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:755:50
+      at responseCallbacks.<computed> (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:622:9)
+      at handleIncomingPacket (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:677:12)
+      at Socket.readFromStdout (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:600:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+[2m00:57:53[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:57:54[22m [31m[1m[vite][22m[39m Pre-transform error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: Multiple exports with the same name "BOARD_OR_BOX_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: The symbol "BOARD_OR_BOX_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: The symbol "WOOD_FRAG" has already been declared
+[2m00:57:54[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: Multiple exports with the same name "BOARD_OR_BOX_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: The symbol "BOARD_OR_BOX_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: The symbol "WOOD_FRAG" has already been declared[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts[39m:326:13
+[33m  
+  [33mMultiple exports with the same name "BOARD_OR_BOX_VERT"[33m
+  324|  `;
+  325|  
+  326|  export const BOARD_OR_BOX_VERT = /* glsl */ `#version 300 es
+     |               ^
+  327|  precision highp float;
+  328|  
+  
+  [33mThe symbol "BOARD_OR_BOX_VERT" has already been declared[33m
+  324|  `;
+  325|  
+  326|  export const BOARD_OR_BOX_VERT = /* glsl */ `#version 300 es
+     |               ^
+  327|  precision highp float;
+  328|  
+  
+  [33mMultiple exports with the same name "WOOD_FRAG"[33m
+  353|  `;
+  354|  
+  355|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  356|  precision highp float;
+  357|  precision highp int;
+  
+  [33mThe symbol "WOOD_FRAG" has already been declared[33m
+  353|  `;
+  354|  
+  355|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  356|  precision highp float;
+  357|  precision highp int;
+  [39m
+      at failureErrorWithLog (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:1472:15)
+      at D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:755:50
+      at responseCallbacks.<computed> (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:622:9)
+      at handleIncomingPacket (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:677:12)
+      at Socket.readFromStdout (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:600:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+[2m00:58:40[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/gl/wood.glsl.ts[22m
+[2m00:58:41[22m [31m[1m[vite][22m[39m Pre-transform error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: Multiple exports with the same name "BOARD_OR_BOX_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: The symbol "BOARD_OR_BOX_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: The symbol "WOOD_FRAG" has already been declared
+[2m00:58:41[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 4 errors:
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: Multiple exports with the same name "BOARD_OR_BOX_VERT"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:326:13: ERROR: The symbol "BOARD_OR_BOX_VERT" has already been declared
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: Multiple exports with the same name "WOOD_FRAG"
+D:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts:355:13: ERROR: The symbol "WOOD_FRAG" has already been declared[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mD:/work/biaozhu/userFeedBack/task-data/44997/workspace/src/gl/wood.glsl.ts[39m:326:13
+[33m  
+  [33mMultiple exports with the same name "BOARD_OR_BOX_VERT"[33m
+  324|  `;
+  325|  
+  326|  export const BOARD_OR_BOX_VERT = /* glsl */ `#version 300 es
+     |               ^
+  327|  precision highp float;
+  328|  
+  
+  [33mThe symbol "BOARD_OR_BOX_VERT" has already been declared[33m
+  324|  `;
+  325|  
+  326|  export const BOARD_OR_BOX_VERT = /* glsl */ `#version 300 es
+     |               ^
+  327|  precision highp float;
+  328|  
+  
+  [33mMultiple exports with the same name "WOOD_FRAG"[33m
+  353|  `;
+  354|  
+  355|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  356|  precision highp float;
+  357|  precision highp int;
+  
+  [33mThe symbol "WOOD_FRAG" has already been declared[33m
+  353|  `;
+  354|  
+  355|  export const WOOD_FRAG = /* glsl */ `#version 300 es
+     |               ^
+  356|  precision highp float;
+  357|  precision highp int;
+  [39m
+      at failureErrorWithLog (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:1472:15)
+      at D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:755:50
+      at responseCallbacks.<computed> (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:622:9)
+      at handleIncomingPacket (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:677:12)
+      at Socket.readFromStdout (D:\work\biaozhu\userFeedBack\task-data\44997\workspace\node_modules\vite\node_modules\esbuild\lib\main.js:600:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
